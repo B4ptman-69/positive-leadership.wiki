@@ -1,4 +1,3 @@
-# JPC Social Networks & Content Strategy Bible — 2026
 ## The Definitive Guide to Writing, Publishing & Growing Jean-Philippe Courtois's Digital Presence
 
 > **Purpose:** This document is the single operational reference for anyone — human or AI — producing content for Jean-Philippe Courtois across LinkedIn, Instagram, YouTube, the newsletter, jpcourtois.com, and podcast distribution. Every format, every rule, every template, and every optimization principle lives here. If it's not in this document, it's not approved.

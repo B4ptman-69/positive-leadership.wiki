@@ -121,7 +121,7 @@ Watching the Pied-Noir community — displaced, unwelcome, with nothing — help
 
 The deepest personal crucible in JPC's life was the loss of his son, Gabriel, in August 2015. This event transformed his entire leadership trajectory — from corporate performance to human significance.
 
-> *"My son, Gabriel, passed away. He left me and my family in deep despair and really broken. It was during that summer. At the end of a walk in the Alps, and we are all gathered all together, the four of us, my wife Pascal, my two daughters, Aurélie and Romane, outside a chalet in the middle of the nature. We are sitting down on the grass, and the four of us were sitting there trying to find a horizon for a family — to give ourselves a perspective, basically sum up for future, individually, but also as a family."*
+> *"My son, Gabriel, passed away. He left me and my family in deep despair and really broken. It was during that summer. At the end of a walk in the Alps, and we are all gathered all together, the four of us, my wife Pascal, my two daughters, Aurore and Romane, outside a chalet in the middle of the nature. We are sitting down on the grass, and the four of us were sitting there trying to find a horizon for a family — to give ourselves a perspective, basically sum up for future, individually, but also as a family."*
 
 > *"So we are all together talking about the most beautiful memories we had of Gabrielle, as a son and as a brother, when one of his messages that he had sent to me came back to my mind. He said, I have this vital desire to positively change the lives of others."*
 
